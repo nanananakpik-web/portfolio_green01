@@ -52,7 +52,7 @@ button { font: inherit; border: 0; background: none; padding: 0; cursor: pointer
 /* ===== Hero ===== */
 .hero { display: flex; height: 900px; border-bottom: 1px solid var(--line); }
 .hero__img { position: relative; flex: 1; overflow: hidden; border-right: 1px solid var(--line); width:50%; }
-.hero__img img { position: absolute; left: -1.37%; top: -6.16%; width: 157.3%; height: 111.79%; object-fit: cover; }
+.hero__img img { position: absolute; left: -1.37%; top: -6.16%; width: 157.3%; height: 111.79%; object-fit: cover; will-change: transform; /* script.js 마우스 효과 */ }
 .hero__text { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 20px; padding: 100px; width:50%; }
 .hero__title { font-size: 50px; font-weight: 500; line-height: 65px; text-transform: capitalize; }
 .hero__desc { padding-bottom: 40px; font-size: 14px; line-height: 22px; color: #323232; opacity: .6; }
